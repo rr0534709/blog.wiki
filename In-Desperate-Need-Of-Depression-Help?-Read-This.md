@@ -1,5 +1,5 @@
 ![](https://i.ibb.co/fDYzXqn/Health-Fox.jpg)
-Something negatively affecting how you think can absolutely ruin your life unless treated. Use the [healthfox](https://www.healthfox.de/)information in this article when you have to break out of the chains of depression that are binding you.
+Something negatively affecting how you think can absolutely ruin your life unless treated. Use the [healthfox](https://www.healthfox.de/) information in this article when you have to break out of the chains of depression that are binding you.
 
 One way to combat depression is to help yourself feel good. It sounds simple, but when life has gotten to the point that you find it difficult to get out of bed and get dressed in the morning, no matter how difficult or tiring it may be, hop in that shower and pick out a flattering outfit to wear for the day. Looking good will help you to feel good as well.
 
@@ -23,4 +23,4 @@ Do not deny your emotions. For depression caused by a traumatic event or loss, i
 
 When dealing with your depression, you need to remember that you aren't alone. This can be an important thing to remember because when a person feels alone it can worsen their depression. There will always be someone out there that is suffering as much as you and even people out there that are willing to help you.
 
-Anything negatively affecting your brain is ultimately going to have a negative effect on your life. This why it's imperative that you act immediately, and use these [health](https://www.healthfox.de/category/health/)tips to help cure your mood disorder. With the right information and the proper action, you can live a life free of depression.
+Anything negatively affecting your brain is ultimately going to have a negative effect on your life. This why it's imperative that you act immediately, and use these [health](https://www.healthfox.de/category/health/) tips to help cure your mood disorder. With the right information and the proper action, you can live a life free of depression.
